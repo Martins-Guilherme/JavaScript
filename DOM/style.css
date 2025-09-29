@@ -1,0 +1,39 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  justify-content: center;
+  align-content: center;
+}
+h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+#paragrafo-inicial {
+  display: block;
+  margin: 10px;
+  text-align: center;
+}
+button {
+  height: 40px;
+  margin: 20px auto 0 auto;
+  width: 50%;
+}
+button:hover {
+  cursor: pointer;
+}
+
+.destaque {
+  background-color: lightblue;
+  color: navy;
+  font-weight: bold;
+  /* padding: 10px; */
+}
